@@ -11,7 +11,7 @@ GMA4J gives you auth, end-to-end encryption and pluggable transports (WebSocket 
 - **Trust-on-first-use server pinning** (SSH `known_hosts` style), so a swapped server key is detected and rejected. (Customizable)
 - **Pluggable authentication** after encryption is up: none, API key, HMAC-SHA256, ECDSA, JWT, or your own.
 - **Runtime connection modes**: low latency (no compression, TCP_NODELAY, urgent sends) and big size (packets beyond the 1 MiB base limit, budgeted server-side), negotiated per connection.
-- **Clients available in different Languages**: Java, [JS (WebSockets)](https://github.com/LOLYAY-INC/gma4j-js), Python (Planned), Rust (Work in Progress)
+- **Clients available in different Languages**: Java, [JS (WebSocket, TCP on Node)](https://github.com/LOLYAY-INC/gma4j-js), Python (Planned), Rust (Work in Progress)
 - **Optional durable delivery**: persisted evidence, receipt ACKs, replay and deduplication.
 
 ## Modules and install
@@ -27,19 +27,7 @@ GMA4J gives you auth, end-to-end encryption and pluggable transports (WebSocket 
 
 A client app depends on `gma4j-client` plus `gma4j-ws` and/or `gma4j-netty`; a server app on `gma4j-server` (and optionally on `gma4j-delivery`). Requires **Java 21+**.
 
-The artifacts ship on Maven Central and on the lolyay repo under the same coordinate; pick either.
-
-**Maven Central** (no repository declaration needed):
-
-```xml
-<dependency>
-  <groupId>dev.lolyay.gma4j</groupId>
-  <artifactId>gma4j-client</artifactId>   <!-- or gma4j-server, gma4j-ws, gma4j-netty, gma4j-delivery -->
-  <version>3.21.0</version>
-</dependency>
-```
-
-**lolyay repo**:
+The artifacts ship on the lolyay repo:
 
 ```xml
 <repositories>
