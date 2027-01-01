@@ -27,22 +27,17 @@ GMA4J gives you auth, end-to-end encryption and pluggable transports (WebSocket 
 
 A client app depends on `gma4j-client` plus `gma4j-ws` and/or `gma4j-netty`; a server app on `gma4j-server` (and optionally on `gma4j-delivery`). Requires **Java 21+**.
 
-The artifacts ship on the lolyay repo:
+The artifacts ship on Maven Central, no extra repository needed:
 
 ```xml
-<repositories>
-  <repository>
-    <id>lolyay</id>
-    <url>https://maven.lolyay.dev/releases</url>
-  </repository>
-</repositories>
-
 <dependency>
   <groupId>dev.lolyay.gma4j</groupId>
   <artifactId>gma4j-client</artifactId>   <!-- or gma4j-server, gma4j-ws, gma4j-netty, gma4j-delivery -->
-  <version>3.21.0</version>
+  <version>3.21.1</version>
 </dependency>
 ```
+
+3.21.0 and older are on `https://maven.lolyay.dev/releases`.
 
 ## Create and register packets
 
