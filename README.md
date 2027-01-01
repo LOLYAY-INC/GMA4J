@@ -37,7 +37,7 @@ The artifacts ship on Maven Central, no extra repository needed:
 </dependency>
 ```
 
-3.21.0 and older are on `https://maven.lolyay.dev/releases`.
+The same builds are on `https://maven.lolyay.dev/releases`, 3.21.0 and older are only there.
 
 ## Create and register packets
 
